@@ -1,4 +1,4 @@
-<!-- totals: runs=161 changes=43 flagged=0 safe=4 skipped=39 -->
+<!-- totals: runs=162 changes=44 flagged=0 safe=5 skipped=39 -->
 # amcheck watchlist scoreboard
 
 Automated daily scan of public Alertmanager configs with amcheck.
@@ -7,14 +7,15 @@ Automated daily scan of public Alertmanager configs with amcheck.
 | Metric | Total |
 |---|---|
 | Configs watched | 114 |
-| Runs to date | 161 |
-| Config changes observed | 43 |
+| Runs to date | 162 |
+| Config changes observed | 44 |
 | Changes flagged for review | 0 |
-| Changes passed as safe | 4 |
+| Changes passed as safe | 5 |
 | Changes skipped (unparseable / template) | 39 |
 
 ## Daily log
 
+- **2026-12-25** — watched 114, 0 new baseline, 1 changed → 0 flagged, 1 safe, 0 skipped
 - **2026-12-24** — watched 114, 0 new baseline, 0 changed → 0 flagged, 0 safe, 0 skipped
 - **2026-12-23** — watched 114, 0 new baseline, 0 changed → 0 flagged, 0 safe, 0 skipped
 - **2026-12-22** — watched 114, 0 new baseline, 0 changed → 0 flagged, 0 safe, 0 skipped
